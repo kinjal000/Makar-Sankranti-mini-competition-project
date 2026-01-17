@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Harvest Festivals | Celebrating Culture & Tradition</title>
+    
+    <!-- Meta Description for SEO -->
+    <meta name="description" content="Explore the vibrant harvest festivals of India - Makar Sankranti, Pongal, Lohri, and Magh Bihu. Learn about traditions, food, music, and celebrations.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Page-specific styles -->
+    <style>
+        /* Home page specific styles */
+        .home-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px 60px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .intro-section {
+            background: white;
+            padding: 40px;
+            border-radius: 24px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            margin-bottom: 40px;
+        }
+
+        .intro-section h2 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .intro-section p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #5D4037;
+            margin-bottom: 15px;
+        }
+
+        .intro-section p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Highlights grid */
+        .highlights-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .highlight-item {
+            text-align: center;
+            padding: 25px 20px;
+            background: linear-gradient(135deg, #FFF8E7, #FFE5D4);
+            border-radius: 16px;
+            transition: transform 0.3s ease;
+        }
+
+        .highlight-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .highlight-item .icon {
+            font-size: 2.5rem;
+            margin-bottom: 12px;
+        }
+
+        .highlight-item h4 {
+            font-size: 1.1rem;
+            color: #C4572B;
+            margin-bottom: 8px;
+        }
+
+        .highlight-item p {
+            font-size: 0.95rem;
+            color: #795548;
+            margin: 0;
+        }
+
+        /* Festival links section */
+        .explore-section {
+            background: linear-gradient(135deg, #C4572B, #FF6B35);
+            padding: 50px 40px;
+            border-radius: 24px;
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+        }
+
+        .explore-section h2 {
+            color: white;
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .explore-section p {
+            color: rgba(255,255,255,0.9);
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+        }
+
+        .festival-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .festival-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: white;
+            color: #C4572B;
+            padding: 15px 30px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .festival-link:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .festival-link .emoji {
+            font-size: 1.3rem;
+        }
+
+        /* Quote section */
+        .quote-section {
+            background: white;
+            padding: 40px;
+            border-radius: 24px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            text-align: center;
+            border-left: 5px solid #F7C548;
+        }
+
+        .quote-section .quote-icon {
+            font-size: 3rem;
+            color: #F7C548;
+            margin-bottom: 15px;
+        }
+
+        .quote-section blockquote {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            font-style: italic;
+            color: #5D4037;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        .quote-section cite {
+            color: #795548;
+            font-size: 1rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .intro-section, .explore-section, .quote-section {
+                padding: 30px 25px;
+            }
+
+            .intro-section h2 {
+                font-size: 1.5rem;
+            }
+
+            .explore-section h2 {
+                font-size: 1.6rem;
+            }
+
+            .festival-link {
+                padding: 12px 20px;
+                font-size: 0.9rem;
+            }
+
+            .quote-section blockquote {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Page Wrapper with Background -->
+    <div class="page-wrapper">
+        
+        <!-- ============================================
+             NAVIGATION BAR
+             ============================================ -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <!-- Logo -->
+                <a href="index.html" class="nav-logo">
+                    <span>🌾</span>
+                    Harvest Festivals
+                </a>
+                
+                <!-- Navigation Links -->
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="makar-sankranti.html">Makar Sankranti</a></li>
+                    <li><a href="pongal.html">Pongal</a></li>
+                    <li><a href="lohri.html">Lohri</a></li>
+                    <li><a href="magh-bihu.html">Magh Bihu</a></li>
+                </ul>
+                
+                <!-- Mobile Menu Toggle -->
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+
+        <!-- ============================================
+             HERO SECTION
+             ============================================ -->
+        <header class="home-hero">
+            <h1 class="home-title">Indian Harvest Festivals</h1>
+            
+            <!-- Decorative Element -->
+            <div class="title-decoration">
+                <span>🌾</span>
+            </div>
+            
+            <p class="home-intro">
+                A celebration of gratitude, community, and the earth's abundance
+            </p>
+        </header>
+
+        <!-- ============================================
+             MAIN CONTENT
+             ============================================ -->
+        <main class="home-content">
+
+            <!-- Introduction Section -->
+            <section class="intro-section">
+                <h2>🌾 What Are Harvest Festivals?</h2>
+                <p>
+                    Harvest festivals are ancient celebrations that mark the end of the agricultural season. 
+                    They are a time when farmers and communities come together to give thanks for the 
+                    successful cultivation of crops. These festivals honor the hard work of farmers, 
+                    the generosity of nature, and the divine blessings that made the harvest possible.
+                </p>
+                <p>
+                    In India, harvest festivals hold special significance. Agriculture has been the backbone 
+                    of Indian civilization for thousands of years, and these festivals reflect the deep 
+                    connection between the people and the land. Each region celebrates in its own unique way, 
+                    with distinct traditions, foods, music, and rituals passed down through generations.
+                </p>
+                <p>
+                    The mid-January harvest season coincides with the sun's transition into Capricorn 
+                    (Makar Sankranti), marking the end of winter and the beginning of longer, warmer days. 
+                    This astronomical event is celebrated across India under different names, but with 
+                    the same spirit of joy, gratitude, and togetherness.
+                </p>
+            </section>
+
+            <!-- Key Highlights -->
+            <section class="intro-section">
+                <h2>✨ The Spirit of Harvest Celebrations</h2>
+                
+                <div class="highlights-grid">
+                    <div class="highlight-item">
+                        <div class="icon">🙏</div>
+                        <h4>Gratitude</h4>
+                        <p>Thanking nature and the divine for bountiful crops</p>
+                    </div>
+                    
+                    <div class="highlight-item">
+                        <div class="icon">👨‍👩‍👧‍👦</div>
+                        <h4>Community</h4>
+                        <p>Bringing families and neighbors together in celebration</p>
+                    </div>
+                    
+                    <div class="highlight-item">
+                        <div class="icon">🍚</div>
+                        <h4>Feasting</h4>
+                        <p>Sharing traditional foods made from fresh harvest</p>
+                    </div>
+                    
+                    <div class="highlight-item">
+                        <div class="icon">🎵</div>
+                        <h4>Music & Dance</h4>
+                        <p>Folk songs and dances passed through generations</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Four Festivals Overview -->
+            <section class="intro-section">
+                <h2>🇮🇳 Four Festivals, One Spirit</h2>
+                <p>
+                    India's diversity shines through its harvest festivals. While the timing is similar—
+                    mid-January, when the winter crops are ready—each region has developed its own 
+                    beautiful traditions:
+                </p>
+                <p>
+                    <strong>Makar Sankranti</strong> fills the skies with colorful kites in Gujarat and Maharashtra. 
+                    <strong>Pongal</strong> sees rice overflowing from pots in Tamil Nadu, symbolizing abundance. 
+                    <strong>Lohri</strong> lights up Punjab with blazing bonfires and the beats of dhol drums. 
+                    <strong>Magh Bihu</strong> brings Assam together with community feasts and the burning of Meji bonfires.
+                </p>
+                <p>
+                    Despite their differences, all four festivals share the same essence: celebrating the harvest, 
+                    honoring farmers, strengthening community bonds, and welcoming the warmth of longer days ahead.
+                </p>
+            </section>
+
+            <!-- Explore Festivals Section -->
+            <section class="explore-section">
+                <h2>🎉 Explore Each Festival</h2>
+                <p>
+                    Click on any festival below to discover its history, traditions, foods, and fascinating facts!
+                </p>
+                
+                <div class="festival-links">
+                    <a href="makar-sankranti.html" class="festival-link">
+                        <span class="emoji">🪁</span>
+                        Makar Sankranti
+                    </a>
+                    <a href="pongal.html" class="festival-link">
+                        <span class="emoji">🍚</span>
+                        Pongal
+                    </a>
+                    <a href="lohri.html" class="festival-link">
+                        <span class="emoji">🔥</span>
+                        Lohri
+                    </a>
+                    <a href="magh-bihu.html" class="festival-link">
+                        <span class="emoji">🏠</span>
+                        Magh Bihu
+                    </a>
+                </div>
+            </section>
+
+            <!-- Quote Section -->
+            <section class="quote-section">
+                <div class="quote-icon">❝</div>
+                <blockquote>
+                    "The harvest is the reward of the farmer's patience, nature's generosity, 
+                    and the community's shared hope."
+                </blockquote>
+                <cite>— An Indian Proverb</cite>
+            </section>
+
+        </main>
+
+        <!-- ============================================
+             FOOTER
+             ============================================ -->
+        <footer class="footer">
+            <div class="footer-content">
+                <h3 class="footer-title">🌾 Indian Harvest Festivals 🌾</h3>
+                <p>Celebrating the rich traditions and cultural heritage of India's harvest season.</p>
+                
+                <!-- Quick Links -->
+                <nav class="footer-links">
+                    <a href="makar-sankranti.html">Makar Sankranti</a>
+                    <a href="pongal.html">Pongal</a>
+                    <a href="lohri.html">Lohri</a>
+                    <a href="magh-bihu.html">Magh Bihu</a>
+                </nav>
+                
+                <div class="footer-divider"></div>
+                
+                <p class="footer-note">
+                    Made with <span>❤️</span> to celebrate India's beautiful traditions
+                </p>
+            </div>
+        </footer>
+
+    </div>
+    <!-- End Page Wrapper -->
+
+    <!-- External JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
